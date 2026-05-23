@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  font-family:'Poppins', sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #dbeafe,
+    #f5f3ff
+  );
+
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:30px;
+}
+
+/* MAIN APP */
+
+.app{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* GLASS CARD */
+
+.container{
+
+  width:950px;
+
+  background: rgba(255,255,255,0.75);
+
+  backdrop-filter: blur(15px);
+
+  border:1px solid rgba(255,255,255,0.4);
+
+  border-radius:30px;
+
+  padding:40px;
+
+  box-shadow:
+    0px 10px 35px rgba(0,0,0,0.08);
+
+  transition:0.3s;
+}
+
+.container:hover{
+
+  transform:translateY(-3px);
+}
+
+/* TITLE */
+
+.title{
+
+  text-align:center;
+
+  font-size:42px;
+
+  color:#1e293b;
+
+  margin-bottom:35px;
+
+  font-weight:700;
+
+  letter-spacing:1px;
+}
+
+/* UPLOAD BOX */
+
+.upload-box{
+
+  background:#f8fafc;
+
+  border:2px dashed #cbd5e1;
+
+  border-radius:20px;
+
+  padding:35px;
+
+  text-align:center;
+
+  transition:0.3s;
+}
+
+.upload-box:hover{
+
+  border-color:#6366f1;
+
+  background:#eef2ff;
+}
+
+.file-input{
+
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+}
+
+/* OPTIONS */
+
+.options{
+
+  margin-top:30px;
+
+  display:flex;
+
+  gap:25px;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+}
+
+.checkbox-group{
+
+  background:white;
+
+  padding:15px 25px;
+
+  border-radius:15px;
+
+  box-shadow:
+    0px 4px 15px rgba(0,0,0,0.05);
+
+  transition:0.3s;
+
+  font-size:17px;
+
+  color:#334155;
+}
+
+.checkbox-group:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+    0px 8px 20px rgba(99,102,241,0.15);
+}
+
+.checkbox-group input{
+
+  margin-right:10px;
+
+  transform:scale(1.2);
+
+  cursor:pointer;
+}
+
+/* BUTTON */
+
+.process-btn{
+
+  width:100%;
+
+  margin-top:35px;
+
+  padding:18px;
+
+  border:none;
+
+  border-radius:16px;
+
+  background: linear-gradient(
+    135deg,
+    #6366f1,
+    #8b5cf6
+  );
+
+  color:white;
+
+  font-size:18px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  box-shadow:
+    0px 10px 25px rgba(99,102,241,0.25);
+}
+
+.process-btn:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:
+    0px 15px 30px rgba(99,102,241,0.35);
+}
+
+/* RESULT SECTION */
+
+.image-section{
+
+  margin-top:40px;
+}
+
+/* IMAGE CARD */
+
+.image-card{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:25px;
+
+  margin-bottom:35px;
+
+  text-align:center;
+
+  box-shadow:
+    0px 8px 25px rgba(0,0,0,0.06);
+
+  transition:0.3s;
+}
+
+.image-card:hover{
+
+  transform:translateY(-3px);
+}
+
+.image-card h2{
+
+  color:#1e293b;
+
+  margin-bottom:20px;
+
+  font-size:28px;
+}
+
+/* IMAGES */
+
+.image-card img{
+
+  width:100%;
+
+  max-width:420px;
+
+  border-radius:20px;
+
+  box-shadow:
+    0px 8px 25px rgba(0,0,0,0.12);
+}
+
+/* DOWNLOAD BUTTON */
+
+.download-btn{
+
+  margin-top:22px;
+
+  padding:14px 28px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#10b981;
+
+  color:white;
+
+  font-size:16px;
+
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  display:inline-flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  box-shadow:
+    0px 8px 20px rgba(16,185,129,0.25);
+}
+
+.download-btn:hover{
+
+  background:#059669;
+
+  transform:translateY(-2px);
+
+  box-shadow:
+    0px 12px 24px rgba(16,185,129,0.35);
+}
+
+/* CAPTION BOX */
+
+.caption-box{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:25px;
+
+  box-shadow:
+    0px 8px 25px rgba(0,0,0,0.06);
+
+  animation:fadeIn 0.5s ease;
+}
+
+.caption-title{
+
+  color:#1e293b;
+
+  margin-bottom:18px;
+
+  font-size:30px;
+}
+
+.caption-text{
+
+  color:#475569;
+
+  line-height:1.9;
+
+  font-size:17px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0px);
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .container{
+
+    padding:25px;
+  }
+
+  .title{
+
+    font-size:32px;
+  }
+
+  .options{
+
+    flex-direction:column;
+  }
+
+  .checkbox-group{
+
+    width:100%;
+  }
+
+  .image-card img{
+
+    max-width:100%;
+  }
+}
